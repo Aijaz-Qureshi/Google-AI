@@ -1,0 +1,5 @@
+{
+  "name": "Bank Statement OCR",
+  "description": "An intelliget OCR tool powered by Gemini to extract transaction data from bank statements. Upload a PDF or image of your statement, and the app will automatically parse all transactions into a clean, copy-pasteable CSV format, complete with auto-categorization.",
+  "requestFramePermissions": []
+}
